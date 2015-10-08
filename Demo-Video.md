@@ -1,2 +1,2 @@
 Welcome to the 3D-touchpad wiki!
-https://geeekstore.blob.core.windows.net/cdn/IMG_0247.MP4?sv=2014-02-14&sr=c&sig=7p%2FOyLR9eIFqKf9fxiyilRkzD1IsdPIopKJozg1nczY%3D&st=2015-10-07T16%3A00%3A00Z&se=2015-12-31T16%3A00%3A00Z&sp=r
+http://geeekstore.blob.core.windows.net/cdn/IMG_0247.MP4?sv=2014-02-14&sr=c&sig=7p%2FOyLR9eIFqKf9fxiyilRkzD1IsdPIopKJozg1nczY%3D&st=2015-10-07T16%3A00%3A00Z&se=2015-12-31T16%3A00%3A00Z&sp=r
